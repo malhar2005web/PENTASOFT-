@@ -24,11 +24,6 @@
     overflow-x: hidden;
     letter-spacing: -0.025em;
   }
-
-  /* Global Cursor Override for Custom Liquid Glass Bubble */
-  *, html, body, a, button, input, select, textarea, [role="button"], .cursor-pointer {
-    cursor: none !important;
-  }
 }
 
 /* Custom Scrollbar */
